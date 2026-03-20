@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quản Lý Nhân Viên</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>👥 Quản Lý Nhân Viên</h1>
+        </header>
+
+        <section class="form-section">
+
+            <h2>Thêm Nhân Viên Mới</h2>
+
+            <form id="form">
+
+                <div class="grid">
+
+                    <div>
+                        <label>Họ và Tên *</label>
+                        <input type="text" id="name" placeholder="Nhập họ và tên...">
+                    </div>
+
+                    <div>
+                        <label>Ngày Sinh *</label>
+                        <input type="date" id="dob">
+                    </div>
+
+                    <div>
+                        <label>Email *</label>
+                        <input type="email" id="email" placeholder="example@email.com">
+                    </div>
+
+                    <div>
+                        <label>Địa Chỉ *</label>
+                        <input type="text" id="address" placeholder="Nhập địa chỉ...">
+                    </div>
+
+                </div>
+
+                <button type="submit" class="add-btn">+ Thêm Nhân Viên</button>
+
+            </form>
+
+        </section>
+
+        <section class="list-section">
+
+            <h2>Danh Sách Nhân Viên</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Họ và Tên</th>
+                        <th>Ngày Sinh</th>
+                        <th>Email</th>
+                        <th>Địa Chỉ</th>
+                        <th>Thao Tác</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tableBody"></tbody>
+
+            </table>
+
+        </section>
+
+        <footer>
+            Tổng số nhân viên: <span id="total">0</span>
+        </footer>
+
+    </div>
+
+    <script src="./scripts.js"></script>
+
+</body>
+
+</html>
